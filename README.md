@@ -1,36 +1,42 @@
-# 🚀 Laravel Starter 12
+# 📖 Guest Book — Laravel 12
 
-Laravel Starter 12 adalah template awal proyek berbasis **Laravel 12**, dirancang untuk memudahkan pengembangan aplikasi dengan struktur yang rapi dan fitur dasar siap pakai.
+Guest Book adalah aplikasi buku tamu sederhana berbasis **Laravel 12**, dibuat untuk mencatat nama, email, dan pesan tamu dengan tampilan modern berbasis Bootstrap.
+
+Sangat cocok sebagai contoh project Laravel dasar untuk pemula ataupun digunakan sebagai fitur nyata dalam aplikasi internal.
 
 ---
 
 ## ⚙️ Fitur Utama
 
-✅ Laravel 12 (PHP 8.3 compatible)  
-✅ Struktur folder modular  
-✅ Authentication (Login & Register)  
-✅ API-ready (dengan route dan controller contoh)  
-✅ Blade template dasar  
-✅ Integrasi dengan Vite & Bootstrap  
-✅ Dukungan environment `.env` yang mudah dikonfigurasi  
+✨ Laravel 12 (PHP 8.3 compatible)
+✨ Tambah tamu dengan form sederhana
+✨ Validasi server & JavaScript (live validation)
+✨ List tamu ditampilkan berurutan
+✨ Tampilan Bootstrap
+✨ Format tanggal otomatis
+✨ Struktural dan siap dikembangkan lebih lanjut
 
 ---
 
 ## 🧩 Instalasi
 
-Pastikan sudah terpasang **PHP ≥ 8.3**, **Composer**, dan **Node.js**.
+Pastikan sudah terpasang:
+
+* **PHP ≥ 8.3**
+* **Composer**
+* **Node.js & NPM**
 
 ```bash
 # Clone repository
-git clone https://github.com/afrizalcode2/laravel-starter-12.git
+git clone https://github.com/username/guestbook-laravel.git
 
-# Masuk ke folder
-cd laravel-starter-12
+# Masuk ke folder project
+cd guestbook-laravel
 
 # Install dependensi PHP
 composer install
 
-# Install dependensi frontend
+# Install asset front-end (opsional)
 npm install && npm run build
 
 # Copy file environment
@@ -39,52 +45,80 @@ cp .env.example .env
 # Generate application key
 php artisan key:generate
 
+# Jalankan migrasi database
+php artisan migrate
+
 # Jalankan server
 php artisan serve
-
 ```
 
 ---
 
-## ⚡ Struktur Folder
+## 🔧 Konfigurasi Database
+
+Edit file `.env`:
+
+```
+DB_DATABASE=nama_database
+DB_USERNAME=username
+DB_PASSWORD=password
+```
+
+Kemudian jalankan:
 
 ```bash
-laravel-starter-12/
-├── app/
-│   ├── Http/
-│   ├── Models/
-│   └── ...
-├── routes/
-│   ├── web.php
-│   └── api.php
-├── resources/
-│   ├── views/
-│   └── js/
-└── ...
+php artisan migrate
+```
 
+---
+
+## 📁 Struktur Folder
+
+```bash
+guestbook-laravel/
+├── app/
+│   ├── Http/Controllers/GuestController.php
+│   ├── Models/Guest.php
+│   └── ...
+├── resources/
+│   └── views/
+│       └── guestbook.blade.php
+├── routes/
+│   └── web.php
+└── ...
 ```
 
 ---
 
 ## 🧑‍💻 Pengembangan
 
-Untuk mode development:
+Mode development:
+
+```bash
 npm run dev
 php artisan serve
+```
 
+---
+
+## 📸 Tampilan
+
+* Form input buku tamu
+* Daftar tamu terbaru
+* Validasi input real-time
 
 ---
 
 ## 🧾 Lisensi
 
-Proyek ini dirilis di bawah lisensi MIT — bebas digunakan untuk kebutuhan pribadi atau komersial.
-Dibuat dengan ❤️ oleh Afrizal Marzuki
+Proyek ini dirilis di bawah lisensi **MIT**.
+Bebas digunakan untuk kebutuhan pribadi maupun komersial.
 
-
+Dibuat dengan ❤️ oleh **Afrizal Marzuki**
 
 ---
 
-## 🌟 Dukungan
+## ⭐ Dukungan
 
-Kalau proyek ini membantu kamu, jangan lupa kasih ⭐ di repo ini!
-Itu sangat berarti untuk pengembangan selanjutnya 😊
+Kalau project ini bermanfaat, jangan lupa kasih ⭐ di GitHub!
+Dukungan kecil kamu sangat berarti 😊
